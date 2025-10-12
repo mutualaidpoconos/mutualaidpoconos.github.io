@@ -1,6 +1,6 @@
 title: Mutual Aid of the Poconos
 description: "Welcome to Mutual Aid of the Poconos"
-theme: minima # GitHub Pages-compatible theme
+theme: jekyl-theme-cayman # GitHub Pages-compatible theme
 markdown: kramdown
 url: "https://mutualaidpoconos.github.io"
 baseurl: "" # Leave empty for user.github.io
