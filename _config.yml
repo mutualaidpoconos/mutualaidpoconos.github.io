@@ -1,0 +1,17 @@
+title: Community Group
+description: "Welcome to our community group website!"
+theme: minima # GitHub Pages-compatible theme
+markdown: kramdown
+url: "https://YOUR-USERNAME.github.io"
+baseurl: "" # Leave empty for user.github.io
+
+# Navigation links (automatically rendered)
+nav_links:
+  - name: Home
+    url: /
+  - name: About
+    url: /about
+
+# Include assets folder
+include:
+  - assets
