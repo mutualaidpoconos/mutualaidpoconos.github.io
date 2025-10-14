@@ -25,7 +25,9 @@
 .main-content {
   background: #ffffffcc;
   border-radius: 10px;
-  padding: 2rem;
+  padding: 2rem; /* 👈 Adds internal padding */
+  margin: 2rem auto; /* 👈 Adds space around the content box */
+  max-width: 900px;  /* 👈 Keeps text readable on large screens */
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
