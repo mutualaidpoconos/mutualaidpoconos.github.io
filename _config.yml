@@ -1,9 +1,10 @@
 title: Mutual Aid of the Poconos
 description: "Welcome to Mutual Aid of the Poconos"
 theme: jekyll-theme-cayman # GitHub Pages-compatible theme
-markdown: kramdown
 url: "https://mutualaidpoconos.github.io"
 baseurl: "" # Leave empty for user.github.io
+
+logo: /assets/logo.png
 
 # Navigation links (automatically rendered)
 nav_links:
@@ -11,6 +12,9 @@ nav_links:
     url: /
   - name: About
     url: /about
+
+plugins:
+  - jekyll-seo-tag
 
 # Include assets folder
 include:

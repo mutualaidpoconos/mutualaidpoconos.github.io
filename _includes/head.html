@@ -1,0 +1,12 @@
+{%- if site.google_analytics -%}
+  {% include google-analytics.html %}
+{%- endif -%}
+
+<!-- Load Cayman theme’s default head elements -->
+{% seo %}
+
+<!-- Load custom site styles -->
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+
+<!-- Optional: favicon or logo -->
+<link rel="icon" href="{{ '/assets/logo.png' | relative_url }}">
