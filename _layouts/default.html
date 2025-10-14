@@ -15,17 +15,25 @@
   </head>
 
   <body>
-    <section class="page-header">
-      <h1 class="project-name">
-        {% if site.logo %}
-          <img src="{{ site.logo | relative_url }}" alt="Logo">
-        {% endif %}
-        {{ site.title }}
-      </h1>
-      {% if site.description %}
-        <h2 class="project-tagline">{{ site.description }}</h2>
-      {% endif %}
-    </section>
+<section class="page-header">
+  <h1 class="project-name">
+    {% if site.logo %}
+      <img src="{{ site.logo | relative_url }}" alt="Logo">
+    {% endif %}
+    {{ site.title }}
+  </h1>
+
+  {% if site.description %}
+    <h2 class="project-tagline">{{ site.description }}</h2>
+  {% endif %}
+
+  <!-- 🧭 Navigation links -->
+<nav class="site-nav">
+  {% for link in site.nav_links %}
+    <a href="{{ link.url | relative_url }}">{{ link.name }}</a>
+  {% endfor %}
+</nav>
+</section>
 
     <section class="main-content">
       {{ content }}
